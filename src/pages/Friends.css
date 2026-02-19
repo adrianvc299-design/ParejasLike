@@ -1,0 +1,197 @@
+.friends-layout {
+  padding-top: 56px;
+  min-height: 100vh;
+  background: var(--dating-bg);
+}
+
+body.dark .friends-layout {
+  background: #18191a;
+}
+
+.friends-main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.friends-title {
+  margin: 0 0 24px 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1c1e21;
+}
+
+body.dark .friends-title {
+  color: #e4e6eb;
+}
+
+.friends-section {
+  background: var(--dating-card);
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+body.dark .friends-section {
+  background: #242526;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.friends-section h2 {
+  margin: 0 0 16px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1c1e21;
+}
+
+.friends-section-desc {
+  margin: -8px 0 12px 0;
+  font-size: 0.9rem;
+  color: #65676b;
+}
+
+body.dark .friends-section-desc {
+  color: #b0b3b8;
+}
+
+body.dark .friends-section h2 {
+  color: #e4e6eb;
+}
+
+.friends-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.friends-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e4e6eb;
+}
+
+body.dark .friends-list-item {
+  border-bottom-color: #3e4042;
+}
+
+.friends-list-item:last-child {
+  border-bottom: none;
+}
+
+.friends-item-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--dating-primary), var(--dating-pink));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-decoration: none;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.friends-item-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.friends-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.friends-item-name {
+  font-weight: 600;
+  color: #1c1e21;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.friends-item-name:hover {
+  text-decoration: underline;
+}
+
+body.dark .friends-item-name {
+  color: #e4e6eb;
+}
+
+.friends-item-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.friends-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.friends-btn-accept {
+  background: linear-gradient(135deg, var(--dating-primary), var(--dating-pink));
+  color: #fff;
+}
+
+.friends-btn-accept:hover {
+  background: linear-gradient(135deg, var(--dating-primary-dark), #C2185B);
+}
+
+.friends-btn-decline {
+  background: #e4e6eb;
+  color: #1c1e21;
+}
+
+body.dark .friends-btn-decline {
+  background: #3e4042;
+  color: #e4e6eb;
+}
+
+.friends-btn-decline:hover {
+  background: #dddfe2;
+}
+
+body.dark .friends-btn-decline:hover {
+  background: #4e5052;
+}
+
+.friends-btn-msg {
+  background: var(--dating-pink-soft);
+  color: var(--dating-primary);
+}
+
+.friends-btn-msg:hover {
+  background: #F8BBD9;
+}
+
+.friends-pending-label {
+  font-size: 0.9rem;
+  color: #65676b;
+}
+
+body.dark .friends-pending-label {
+  color: #b0b3b8;
+}
+
+.friends-empty {
+  color: #65676b;
+  margin: 0;
+  padding: 12px 0;
+}
+
+body.dark .friends-empty {
+  color: #b0b3b8;
+}

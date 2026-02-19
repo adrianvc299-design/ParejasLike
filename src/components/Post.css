@@ -1,0 +1,307 @@
+.post {
+  background: var(--dating-card);
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  padding: 0;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(142, 36, 170, 0.06);
+}
+
+body.dark .post {
+  background: #242526;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+body.dark .post-author,
+body.dark .post-text,
+body.dark .post-comment {
+  color: #e4e6eb;
+}
+
+body.dark .post-time,
+body.dark .post-stats {
+  color: #b0b3b8;
+}
+
+body.dark .post-action:hover {
+  background: #3e4042;
+}
+
+body.dark .post-comments-list {
+  border-top-color: #3e4042;
+}
+
+body.dark .post-comment-form input {
+  background: #3e4042;
+  color: #e4e6eb;
+}
+
+body.dark .post-comment-form input::placeholder {
+  color: #b0b3b8;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #E91E63, #AD1457);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.post-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.post-author {
+  font-weight: 600;
+  color: #1c1e21;
+  text-decoration: none;
+}
+
+.post-author:hover {
+  text-decoration: underline;
+}
+
+.post-time {
+  font-size: 0.85rem;
+  color: #65676b;
+}
+
+.post-text {
+  margin: 0 0 12px 0;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #1c1e21;
+  white-space: pre-wrap;
+}
+
+.post-stats {
+  padding: 8px 0;
+  border-bottom: 1px solid #e4e6eb;
+  font-size: 0.9rem;
+  color: #65676b;
+}
+
+.post-likes-count {
+  margin-right: 8px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.post-action {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: none;
+  color: #65676b;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.post-action:hover {
+  background: #f0f2f5;
+}
+
+.post-action-active {
+  color: var(--dating-primary);
+  font-weight: 600;
+  background: rgba(142, 36, 170, 0.12);
+}
+
+body.dark .post-action-active {
+  color: #F48FB1;
+  background: rgba(244, 143, 177, 0.25);
+}
+
+.post-comments-list {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e4e6eb;
+}
+
+.post-comment {
+  padding: 8px 0;
+  font-size: 0.95rem;
+  color: #1c1e21;
+}
+
+.post-comment strong {
+  margin-right: 6px;
+}
+
+.post-comment-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.post-comment-form input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 24px;
+  background: #f0f2f5;
+  font-size: 0.95rem;
+}
+
+.post-comment-form input:focus {
+  outline: none;
+}
+
+.post-comment-form button {
+  padding: 10px 16px;
+  background: linear-gradient(135deg, var(--dating-primary), var(--dating-pink));
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.post-comment-form button:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--dating-primary-dark), #C2185B);
+}
+
+.post-comment-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Tarjetas tipo dating: foto grande, edad, corazón */
+.post-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.post-card-photo-wrap {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-card-photo {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #FCE4EC 0%, #F8BBD9 100%);
+}
+
+.post-card-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--dating-primary) 0%, var(--dating-pink) 100%);
+}
+
+.post-card-photo-initial {
+  font-size: 5rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.post-card-info {
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid rgba(142, 36, 170, 0.08);
+}
+
+.post-card-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--dating-primary);
+  text-decoration: none;
+}
+
+.post-card-name:hover {
+  text-decoration: underline;
+  color: var(--dating-primary-dark);
+}
+
+.post-card-age {
+  font-size: 0.95rem;
+  color: #65676b;
+}
+
+.post-card-heart {
+  margin-left: auto;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: var(--dating-pink-soft);
+  font-size: 1.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.post-card-heart:hover {
+  background: #F8BBD9;
+  transform: scale(1.08);
+}
+
+.post-card-heart-active {
+  background: rgba(142, 36, 170, 0.15);
+}
+
+.post-card-heart-active:hover {
+  background: rgba(142, 36, 170, 0.25);
+}
+
+body.dark .post-card-info {
+  border-top-color: #3e4042;
+}
+
+body.dark .post-card-name {
+  color: #F48FB1;
+}
+
+body.dark .post-card-name:hover {
+  color: #F8BBD9;
+}
+
+body.dark .post-card-age {
+  color: #b0b3b8;
+}
+
+body.dark .post-card-heart {
+  background: #3e4042;
+}
+
+body.dark .post-card-heart:hover {
+  background: #4e5052;
+}
+
+body.dark .post-card-heart-active {
+  background: rgba(244, 143, 177, 0.3);
+}
+
+body.dark .post-card-heart-active:hover {
+  background: rgba(244, 143, 177, 0.45);
+}

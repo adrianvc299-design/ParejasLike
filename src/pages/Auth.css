@@ -1,0 +1,162 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #8E24AA 0%, #E91E63 50%, #AD1457 100%);
+}
+
+.auth-card {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+body.dark .auth-card {
+  background: #242526;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+body.dark .auth-card h2 {
+  color: #e4e6eb;
+}
+
+body.dark .auth-card input {
+  background: #3e4042;
+  border-color: #3e4042;
+  color: #e4e6eb;
+}
+
+body.dark .auth-card input::placeholder {
+  color: #b0b3b8;
+}
+
+body.dark .auth-footer,
+body.dark .auth-demo {
+  color: #b0b3b8;
+}
+
+.auth-logo {
+  color: #8E24AA;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.25rem;
+  color: #1c1e21;
+  text-align: center;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border: 1px solid #dddfe2;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #8E24AA;
+  box-shadow: 0 0 0 2px rgba(142, 36, 170, 0.25);
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  background: linear-gradient(135deg, #8E24AA, #E91E63);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-card button:hover {
+  background: linear-gradient(135deg, #6A1B9A, #C2185B);
+}
+
+.auth-error {
+  color: #b94a48;
+  font-size: 0.9rem;
+  margin: -4px 0 8px 0;
+}
+
+.auth-success {
+  color: #2e7d32;
+  font-size: 0.9rem;
+  margin: -4px 0 8px 0;
+}
+
+.auth-forgot {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.auth-forgot a {
+  color: #8E24AA;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-recovery-desc,
+.auth-recovery-message {
+  font-size: 0.95rem;
+  color: #65676b;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.auth-recovery-desc code {
+  background: rgba(142, 36, 170, 0.12);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
+
+body.dark .auth-recovery-desc,
+body.dark .auth-recovery-message {
+  color: #b0b3b8;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 1rem;
+  color: #65676b;
+}
+
+.auth-footer a {
+  color: #8E24AA;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-demo {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #65676b;
+}
+
+.auth-mode {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.auth-mode-real {
+  color: #8E24AA;
+  font-weight: 600;
+}

@@ -1,0 +1,329 @@
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  background: var(--dating-card);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  gap: 12px;
+  z-index: 100;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  border-bottom: 1px solid rgba(142, 36, 170, 0.1);
+}
+
+.topbar-logo {
+  color: var(--dating-primary);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.topbar-logo-heart {
+  font-size: 1.25rem;
+}
+
+.topbar-search {
+  flex: 1;
+  max-width: 240px;
+  position: relative;
+}
+
+.topbar-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  opacity: 0.6;
+  color: var(--dating-primary);
+}
+
+.topbar-search input {
+  width: 100%;
+  padding: 8px 12px 8px 36px;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.9);
+  color: #1c1e21;
+  font-size: 0.9rem;
+}
+
+.topbar-search input::placeholder {
+  color: #65676b;
+}
+
+.topbar-search-results {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  max-height: 320px;
+  overflow-y: auto;
+  background: var(--dating-card);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border: 1px solid rgba(142, 36, 170, 0.15);
+  z-index: 200;
+}
+
+.topbar-search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  background: none;
+  color: var(--dating-text, #1c1e21);
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.topbar-search-item:hover {
+  background: var(--dating-pink-soft, rgba(142, 36, 170, 0.08));
+}
+
+.topbar-search-item.topbar-search-empty {
+  cursor: default;
+  color: #65676b;
+}
+
+.topbar-search-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: linear-gradient(135deg, var(--dating-primary), var(--dating-pink));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.topbar-search-avatar-initial {
+  font-family: inherit;
+}
+
+.topbar-search-name {
+  flex: 1;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-search-age {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+body.dark .topbar-search-results {
+  border-color: rgba(255,255,255,0.1);
+}
+
+body.dark .topbar-search-item.topbar-search-empty {
+  color: #b0b3b8;
+}
+
+.topbar-nav {
+  display: flex;
+  gap: 4px;
+}
+
+.topbar-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--dating-primary);
+  text-decoration: none;
+  font-size: 1.25rem;
+  border-radius: 50%;
+}
+
+.topbar-icon:hover {
+  background: var(--dating-pink-soft);
+}
+
+.topbar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topbar-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--dating-primary), var(--dating-pink));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  overflow: hidden;
+}
+
+.topbar-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.topbar-logout {
+  padding: 6px 14px;
+  background: var(--dating-primary);
+  border: none;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.topbar-logout:hover {
+  background: var(--dating-primary-dark);
+}
+
+.topbar-icon button {
+  border: none;
+  cursor: pointer;
+  background: none;
+}
+
+/* Notificaciones */
+.topbar-notif-wrap {
+  position: relative;
+}
+
+.topbar-icon-notif {
+  position: relative;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1.25rem;
+}
+
+.topbar-notif-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  border-radius: 10px;
+  background: #e41e3a;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.topbar-notif-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 320px;
+  max-height: 400px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--dating-card);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border: 1px solid rgba(142, 36, 170, 0.15);
+  z-index: 200;
+}
+
+.topbar-notif-header {
+  padding: 12px 14px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--dating-text, #1c1e21);
+  border-bottom: 1px solid rgba(142, 36, 170, 0.12);
+}
+
+.topbar-notif-empty {
+  padding: 24px 14px;
+  text-align: center;
+  color: #65676b;
+  font-size: 0.9rem;
+}
+
+.topbar-notif-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  background: none;
+  color: var(--dating-text, #1c1e21);
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.topbar-notif-item:hover {
+  background: var(--dating-pink-soft, rgba(142, 36, 170, 0.08));
+}
+
+.topbar-notif-item-unread {
+  background: rgba(142, 36, 170, 0.06);
+}
+
+.topbar-notif-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.topbar-notif-text {
+  flex: 1;
+  line-height: 1.35;
+}
+
+.topbar-notif-text strong {
+  font-weight: 600;
+}
+
+.topbar-notif-footer {
+  padding: 10px 14px;
+  text-align: center;
+  color: var(--dating-primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  border-top: 1px solid rgba(142, 36, 170, 0.12);
+}
+
+.topbar-notif-footer:hover {
+  background: var(--dating-pink-soft);
+}
+
+body.dark .topbar-notif-dropdown {
+  border-color: rgba(255,255,255,0.1);
+}
+
+body.dark .topbar-notif-empty {
+  color: #b0b3b8;
+}
